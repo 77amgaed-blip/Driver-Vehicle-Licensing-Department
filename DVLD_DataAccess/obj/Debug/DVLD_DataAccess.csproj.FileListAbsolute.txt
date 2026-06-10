@@ -1,0 +1,6 @@
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.dll
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\bin\Debug\DVLD_DataAccess.pdb
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.dll
+C:\Users\amgad\source\repos\DVLD\DVLD_DataAccess\obj\Debug\DVLD_DataAccess.pdb
